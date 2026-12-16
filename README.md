@@ -52,7 +52,6 @@ I'm a **Computer Engineering graduate** and **Full-Stack Developer** who builds 
 
 <p>
   <img src="https://img.shields.io/badge/SELENIUM-0B3B3C?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/PYTEST-0B3B3C?style=for-the-badge&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/POSTMAN-0B3B3C?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 

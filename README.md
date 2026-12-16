@@ -60,8 +60,6 @@ I'm a **Computer Engineering graduate** and **Full-Stack Developer** who builds 
 <p>
   <img src="https://img.shields.io/badge/GIT-0B3B3C?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GITHUB-0B3B3C?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/JIRA-0B3B3C?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/BUGZILLA-0B3B3C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/VS%20CODE-0B3B3C?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
